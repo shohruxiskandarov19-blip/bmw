@@ -1,0 +1,182 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#0b0b0b;
+  color:#fff;
+}
+
+.container{
+  max-width:1400px;
+  margin:auto;
+  padding:0 20px;
+}
+
+/* HEADER */
+.header{
+  height:100vh;
+  background:url("images/bg.jpg") center/cover no-repeat;
+  position:relative;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.7);
+}
+
+.nav{
+  display:flex;
+  justify-content:space-between;
+  padding:25px 0;
+  position:relative;
+  z-index:2;
+}
+
+.logo{
+  font-size:32px;
+}
+
+.logo span{
+  color:#ff2e2e;
+}
+
+.nav ul{
+  display:flex;
+  gap:25px;
+  list-style:none;
+}
+
+.hero{
+  height:80vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:20px;
+  position:relative;
+  z-index:2;
+}
+
+.hero h1{
+  font-size:64px;
+}
+
+.hero button{
+  padding:12px 30px;
+  border:none;
+  background:#ff2e2e;
+  color:#fff;
+  border-radius:30px;
+  cursor:pointer;
+  font-size:18px;
+}
+
+/* MAIN */
+.section-title{
+  text-align:center;
+  font-size:42px;
+  margin:80px 0 50px;
+}
+
+.cars{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+  padding-bottom:100px;
+}
+
+.card{
+  background:#111;
+  border-radius:20px;
+  padding:20px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(255,46,46,.4);
+}
+
+.card img{
+  width:100%;
+  height:160px;
+  object-fit:contain;
+}
+
+.card h3{
+  margin-top:15px;
+  font-size:24px;
+}
+
+.card p{
+  color:#aaa;
+  margin:8px 0;
+}
+
+.card span{
+  color:#ff2e2e;
+  font-size:20px;
+}
+.header{
+    background-image: url("./bmw.png");
+}
+
+/* FOOTER */
+.footer{
+  background:#050505;
+  padding:70px 0 30px;
+  border-top:1px solid rgba(255,255,255,.1);
+}
+
+.footer__grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:40px;
+}
+
+.footer__box h3{
+  font-size:28px;
+  margin-bottom:15px;
+}
+
+.footer__box h4{
+  font-size:20px;
+  margin-bottom:15px;
+}
+
+.footer__box p{
+  color:#aaa;
+  line-height:1.6;
+}
+
+.footer__box ul{
+  list-style:none;
+}
+
+.footer__box ul li{
+  margin-bottom:10px;
+  color:#aaa;
+}
+
+.footer__box a{
+  color:#aaa;
+  text-decoration:none;
+}
+
+.footer__box a:hover{
+  color:#ff2e2e;
+}
+
+.socials{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.footer__bottom{
+  text-align:center;
+  margin-top:50px;
+  color:#666;
+  font-size:14px;
+}
